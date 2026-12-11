@@ -19,6 +19,9 @@ domain now redirects here.
 - **Colours:** trust (navy `#0B1B3F`, blue `#2563EB`), intelligence (indigo `#6366F1`), progress
   (teal `#2DD4BF`). Buttons are blue, small labels teal.
 - **Look:** dark infrastructure style on an engineering grid. Fonts: Geist and JetBrains Mono, self-hosted.
+- **Shared with the product sites (from 2026-12-11):** tdb.asvanlabs.com and docs.tdb.asvanlabs.com stay light but use
+  this brand layer: blue `#2563EB` (hover `#1D4ED8`), Geist for text and headings (600), JetBrains Mono, both self-hosted,
+  and section labels in teal monospace capitals (`#0F766E` on white). The docs' dark mode uses this site's palette.
 - **Sections:** hero, Who we are, What drives us, Products, Latest, Contact. The header's Products menu opens each
   product's own site in a new tab. Products keep their own marks, on the same tile as the Asvan Labs `<A>` (The Data-Bridge:
   a white arch over a teal deck on two piers, `tdb-mark.svg`, from 2026-11-13; the same SVG is the
